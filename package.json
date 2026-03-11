@@ -1,0 +1,25 @@
+{
+  "name": "auth-lib",
+  "version": "1.0.0",
+  "description": "authentication and authorization library",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/m-arshad-dev/node-auth-lib.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/m-arshad-dev/node-auth-lib/issues"
+  },
+  "homepage": "https://github.com/m-arshad-dev/node-auth-lib#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.3.1",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
