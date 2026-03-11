@@ -1,12 +1,17 @@
-const authMiddleware = require("./src/middleware/authMiddleware");
-const roleMiddleware = require("./src/authorization/roleMiddleware");
+const authenticate = require("./src/middleware/authenticate");
+const authorize = require("./src/middleware/authorize");
 
-const jwtService = require("./src/services/jwtService");
+const tokenService = require("./src/services/tokenService");
 const passwordService = require("./src/services/passwordService");
+const blacklistService = require("./src/services/blacklistService");
+
+const permissionService = require("./src/permissions/permissionService");
 
 module.exports = {
-  authMiddleware,
-  roleMiddleware,
-  jwtService,
-  passwordService
+  authenticate,
+  authorize,
+  tokenService,
+  passwordService,
+  blacklistService,
+  permissionService
 };
